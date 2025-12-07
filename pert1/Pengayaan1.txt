@@ -10,7 +10,7 @@ Jawaban
 
 1. Fungsi adalah metode yang mengembalikan nilai, prosedur adalah metode yang tidak mengembalikan nilai hanya melakukan aksi
 2. Mencegah perubahan nilai yang tidak disengaja. Nilai yang seharusnya tetap terlindungi dari modifikasi oleh bagian kode lain yang mungkin salah logika
-3. /Users/izazfalih/IdeaProjects/Responsi 2 Praktikum PBO/src/pert1/UjiPengguna.Java:9:13
+3. /Users/MfathanRamdani/IdeaProjects/Responsi 2 Praktikum PBO/src/pert1/UjiPengguna.Java:9:13
     java: cannot assign a value to final variable faktorAktivitas
     Pengguna user = new Pengguna();
         user.faktorAktivitas = 1.5;
