@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert1" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert2" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert3" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert4" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert5" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert6" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert7" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pert8" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
